@@ -1,36 +1,33 @@
-# Inventory_Production_Transaction-correlation
+Inventory_Production_Transaction_Correlation
 
-Developed a supply chain and manufacturing SQL analytics project using inventory and production order datasets containing 45+ business focused SQL queries designed to solve real operational challenges across inventory planning, production efficiency, material cost analysis, and scrap reduction.
+📊 Built a Supply Chain & Manufacturing SQL Analytics Project using 2 connected manufacturing datasets and 45+ SQL business queries to analyze inventory shortages, production demand, scrap generation, material cost, and production efficiency across manufacturing operations.
 
-Analyzed 2 connected manufacturing datasets covering:
+🔍 Performed operational analysis on:
 
-Inventory quantities
-Production orders
-Material usage
-Scrap generation
-Product categories
-Production timelines
-Inventory valuation
+Inventory quantities and valuation
+Production orders and timelines
+Material usage and scrap generation
+Product categories and demand patterns
+Inventory vs production correlation
 
-Generated operational insights related to:
+📈 Generated quantitative business insights including:
 
-Inventory shortages and excess stock
-Production demand vs inventory balancing
-Scrap cost reduction opportunities
-Slow moving and high value inventory
-Production delay analysis
-Inventory turnover risk
-Material cost optimization
-Dead stock identification
+Identified production categories with scrap cost percentage reaching ~34%
+Detected inventory shortage gaps where production demand exceeded available stock
+Identified slow moving high value inventory with low production utilization
+Ranked top production jobs contributing highest material and scrap costs
+Analyzed production orders with above average duration impacting operational efficiency
+Measured inventory demand gaps and high inventory exposure categories
+Identified products with zero production demand indicating dead stock risk
 
-Applied SQL concepts including:
+⚙️ Applied SQL concepts including:
 
 SELECT, WHERE, DISTINCT
 GROUP BY, HAVING
 INNER JOIN, LEFT JOIN
-Subqueries and Correlated Subqueries
+Subqueries & Correlated Subqueries
 Common Table Expressions (CTEs)
-Window Functions and RANK()
+Window Functions & RANK()
 CASE WHEN logic
 EXISTS / NOT EXISTS
 COUNT(), SUM(), AVG()
@@ -38,17 +35,17 @@ CAST(), ISNULL(), NULLIF()
 DATEDIFF(), MONTH(), YEAR()
 LIKE, IN, BETWEEN
 
-Project Deliverables:
+📌 Key Project Deliverables:
 
-45+ SQL business queries
-Inventory shortage analysis
-Scrap cost tracking
-Production performance analysis
-Inventory valuation reporting
-Manufacturing operations insights
+Developed 45+ business focused SQL queries
+Built inventory shortage and excess inventory analysis
+Created scrap cost and material cost tracking queries
+Performed production efficiency and delay analysis
+Generated inventory valuation and manufacturing performance insights
 
-Tools Used:
+🛠 Tools Used:
 
 Microsoft SQL Server
 SQL Server Management Studio (SSMS)
 GitHub
+CSV Manufacturing Datasets
